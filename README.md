@@ -1,0 +1,2 @@
+# smartsticker.test
+NFC sticker
